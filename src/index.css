@@ -1,0 +1,102 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 230 90% 18%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 230 90% 18%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 230 90% 18%;
+
+    --primary: 230 90% 22%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 230 40% 95%;
+    --secondary-foreground: 230 90% 22%;
+
+    --muted: 230 25% 96%;
+    --muted-foreground: 230 20% 45%;
+
+    --accent: 25 95% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 230 20% 90%;
+    --input: 230 20% 90%;
+    --ring: 25 95% 53%;
+
+    --radius: 0.75rem;
+
+    /* Custom tokens for ES theme - Blue and Orange */
+    --blue-primary: 230 90% 22%;
+    --blue-light: 230 40% 92%;
+    --orange-primary: 25 95% 53%;
+    --orange-light: 25 90% 92%;
+    --success: 145 65% 45%;
+    --warm-white: 40 20% 98%;
+    
+    /* Gradients */
+    --gradient-hero: linear-gradient(135deg, hsl(230 90% 22%) 0%, hsl(230 85% 32%) 100%);
+    --gradient-accent: linear-gradient(135deg, hsl(25 95% 53%) 0%, hsl(25 90% 60%) 100%);
+    
+    /* Shadows */
+    --shadow-sm: 0 2px 8px hsl(230 40% 20% / 0.08);
+    --shadow-md: 0 4px 16px hsl(230 40% 20% / 0.12);
+    --shadow-lg: 0 8px 32px hsl(230 40% 20% / 0.16);
+    
+    /* Transitions */
+    --transition-base: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+    --transition-smooth: all 0.4s cubic-bezier(0.25, 0.1, 0.25, 1);
+  }
+
+  .dark {
+    --background: 230 60% 8%;
+    --foreground: 0 0% 98%;
+
+    --card: 230 50% 12%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 230 50% 12%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 0 0% 98%;
+    --primary-foreground: 230 90% 22%;
+
+    --secondary: 230 40% 18%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 230 40% 18%;
+    --muted-foreground: 230 20% 65%;
+
+    --accent: 25 95% 53%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 230 40% 22%;
+    --input: 230 40% 22%;
+    --ring: 25 95% 53%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
