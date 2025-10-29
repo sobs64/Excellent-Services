@@ -7,6 +7,7 @@ import Testimonials from "@/components/Testimonials";
 import Gallery from "@/components/Gallery";
 import Contact from "@/components/Contact";
 import Footer from "@/components/Footer";
+import FloatingActions from "@/components/FloatingActions";
 import { ServiceModalProvider } from "@/contexts/ServiceModalContext";
 
 const Index = () => {
@@ -22,6 +23,7 @@ const Index = () => {
         <Gallery />
         <Contact />
         <Footer />
+        <FloatingActions />
       </div>
     </ServiceModalProvider>
   );
