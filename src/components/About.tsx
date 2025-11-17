@@ -1,9 +1,9 @@
 import { CheckCircle } from "lucide-react";
-import aboutImage from "@/assets/about-team.jpg";
+import aboutImage from "@/assets/gallery_4.jpg";
 
 const About = () => {
   const values = [
-    "15+ years of industry expertise",
+    "26+ years of industry expertise",
     "Trained & verified personnel",
     "24/7 dedicated support",
     "Cutting-edge technology solutions",
@@ -23,7 +23,7 @@ const About = () => {
               />
             </div>
             <div className="absolute -bottom-6 -right-6 bg-accent text-accent-foreground rounded-2xl p-6 shadow-xl max-w-xs">
-              <p className="text-4xl font-bold mb-1">15+</p>
+              <p className="text-4xl font-bold mb-1">26+</p>
               <p className="text-sm font-medium">Years of Excellence</p>
             </div>
           </div>

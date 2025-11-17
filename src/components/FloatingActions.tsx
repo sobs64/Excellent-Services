@@ -2,8 +2,8 @@ import { Phone, MessageCircle } from "lucide-react";
 
 const FloatingActions = () => {
   // Replace with your actual phone number (format: country code + number without spaces)
-  const phoneNumber = "1234567890"; // Update this
-  const whatsappNumber = "1234567890"; // Update this
+  const phoneNumber = "919141886406"; // Update this
+  const whatsappNumber = "919141886406"; // Update this
 
   return (
     <div className="fixed bottom-6 right-6 flex flex-col gap-3 z-50">

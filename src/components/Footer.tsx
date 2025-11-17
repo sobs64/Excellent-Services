@@ -81,12 +81,12 @@ const Footer = () => {
           <div>
             <h3 className="text-lg font-bold mb-4">Contact Us</h3>
             <ul className="space-y-2 text-primary-foreground/80">
-              <li>+91 98765 43210</li>
-              <li>info@excellentsecurity.com</li>
+              <li>+91 91418 86406</li>
+              <li>excellentserviceat2022@gmail.com</li>
               <li>
-                123 Business District,
+                o.5/A, 1st floor, Bhoopasandra Main road, 
                 <br />
-                Mumbai, Maharashtra 400001
+                Bengaluru, Karnataka-560094.
               </li>
             </ul>
           </div>
